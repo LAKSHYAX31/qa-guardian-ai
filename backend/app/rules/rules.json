@@ -1,0 +1,9 @@
+[
+  {
+    "id": "MissingEvent",
+    "type": "missing_event",
+    "trigger_event": "split",
+    "required_event": "betCategory",
+    "message": "Split detected without BetCategory."
+  }
+]
