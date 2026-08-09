@@ -5,5 +5,12 @@
     "trigger_event": "split",
     "required_event": "betCategory",
     "message": "Split detected without BetCategory."
+  },
+  {
+    "id": "BetBeforeCardInc",
+    "type": "event_order",
+    "first_event": "bet",
+    "second_event": "cardinc",
+    "message": "Bet must occur before cardinc."
   }
 ]

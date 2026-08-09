@@ -33,13 +33,16 @@ class AnalysisService:
         )
 
         response_events = [
-            EventResponse(
-                name=e.name,
-                rawLog=e.raw_log,
-                attributes=e.attributes
-            )
-            for e in result.events
-        ]
+        EventResponse(
+        name=e.name,
+        rawLog=e.raw_log,
+        attributes=e.attributes,
+        timestamp=e.timestamp,
+        sequence=e.sequence,
+        format=e.format
+    )
+    for e in result.events
+]
         response_violations = [
         ViolationResponse(
         rule=v.rule,
